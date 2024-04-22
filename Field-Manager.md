@@ -1,11 +1,11 @@
-= Generic Field Entity with FieldValues =
+# Generic Field Entity with FieldValues =
 
-== Overview ==
+## Overview
 The generic field entity system provides a flexible way to manage different types of data across various entities. It utilizes the FieldValues table to store values associated with specific fields, identified by their unique field IDs. These fields can be utilized with different entities, such as users, cohorts, and more.
 
-== Database Schema ==
+## Database Schema
 
-=== FieldValues Table ===
+### FieldValues Table
 | Column Name           | Data Type         | Description                                              |
 |-----------------------|-------------------|----------------------------------------------------------|
 | value                 | VARCHAR           | Value of the field.                                      |
@@ -17,7 +17,7 @@ The generic field entity system provides a flexible way to manage different type
 | createdBy             | uuid              | Creator of the field value.                              |
 | updatedBy             | uuid              | Last updater of the field value.                         |
 
-=== Fields Table ===
+### Fields Table
 | Column Name           | Data Type         | Description                                              |
 |-----------------------|-------------------|----------------------------------------------------------|
 | fieldId               | uuid              | Unique identifier for the field.                          |
@@ -46,7 +46,7 @@ The generic field entity system provides a flexible way to manage different type
 | contextType           | VARCHAR           | Type of the context.                                     |
 | fieldParams           | JSONB             | Additional parameters for the field.                     |
 
-=== Users Table ===
+### Users Table 
 | Column Name           | Data Type         | Description                                              |
 |-----------------------|-------------------|----------------------------------------------------------|
 | userId                | uuid              | Unique identifier for the user.                          |
@@ -67,7 +67,7 @@ The generic field entity system provides a flexible way to manage different type
 | tenantId              | uuid              | Identifier of the tenant.                                |
 | status                | BOOLEAN           | Status of the user.                                      |
 
-=== Cohort Table ===
+### Cohort Table
 | Column Name           | Data Type         | Description                                              |
 |-----------------------|-------------------|----------------------------------------------------------|
 | cohortId              | uuid              | Unique identifier for the cohort.                        |
@@ -86,13 +86,13 @@ The generic field entity system provides a flexible way to manage different type
 | updatedBy             | uuid              | ID of the user who last updated the cohort.              |
 | status                | BOOLEAN           | Indicates whether the cohort is active or not.           |
 
-== Implementation Details ==
+## Implementation Details ==
 * Utilize the provided database schema to implement the generic field entity system in your application.
 * Ensure proper handling of field values associated with different entities.
 * Implement CRUD operations for managing fields, field values, users, and cohorts.
 * Incorporate necessary validation and access control mechanisms to maintain data integrity and security.
 
-== Conclusion ==
+## Conclusion ==
 The generic field entity system with FieldValues provides a versatile solution for managing diverse data requirements across various entities. By adhering to the provided schema and implementation guidelines, you can effectively incorporate this system into your application, ensuring efficient data management and flexibility.
 
 This documentation serves as a comprehensive guide for understanding and implementing the generic field entity system with FieldValues. For further assistance or inquiries, please refer to the provided contact
