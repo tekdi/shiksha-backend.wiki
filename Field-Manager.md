@@ -6,7 +6,7 @@ The generic field entity system provides a flexible way to manage different type
 == Database Schema ==
 
 === FieldValues Table ===
-{| class="wikitable"
+{|
 |-
 ! Column Name !! Data Type !! Description
 |-
@@ -28,7 +28,7 @@ The generic field entity system provides a flexible way to manage different type
 |}
 
 === Fields Table ===
-{| class="wikitable"
+{|
 |-
 ! Column Name !! Data Type !! Description
 |-
@@ -84,7 +84,7 @@ The generic field entity system provides a flexible way to manage different type
 |}
 
 === Users Table ===
-{| class="wikitable"
+{|
 |-
 ! Column Name !! Data Type !! Description
 |-
@@ -124,7 +124,7 @@ The generic field entity system provides a flexible way to manage different type
 |}
 
 === Cohort Table ===
-{| class="wikitable"
+{|
 |-
 ! Column Name !! Data Type !! Description
 |-
