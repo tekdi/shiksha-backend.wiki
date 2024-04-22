@@ -8,7 +8,7 @@ The generic field entity system provides a flexible way to manage different type
 === FieldValues Table ===
 {| class="wikitable"
 |-
-! Column !! Data Type !! Description
+! Column Name !! Data Type !! Description
 |-
 | value || character varying || Value of the field.
 |-
@@ -30,7 +30,7 @@ The generic field entity system provides a flexible way to manage different type
 === Fields Table ===
 {| class="wikitable"
 |-
-! Column !! Data Type !! Description
+! Column Name !! Data Type !! Description
 |-
 | fieldId || uuid || Unique identifier for the field.
 |-
@@ -86,7 +86,7 @@ The generic field entity system provides a flexible way to manage different type
 === Users Table ===
 {| class="wikitable"
 |-
-! Column !! Data Type !! Description
+! Column Name !! Data Type !! Description
 |-
 | userId || uuid || Unique identifier for the user.
 |-
@@ -126,7 +126,7 @@ The generic field entity system provides a flexible way to manage different type
 === Cohort Table ===
 {| class="wikitable"
 |-
-! Column !! Data Type !! Description
+! Column Name !! Data Type !! Description
 |-
 | cohortId || uuid || Unique identifier for the cohort.
 |-
