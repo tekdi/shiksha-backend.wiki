@@ -6,85 +6,162 @@ The generic field entity system provides a flexible way to manage different type
 == Database Schema ==
 
 === FieldValues Table ===
-Stores values associated with fields.
-* **Columns:**
-  - `value`: Value of the field.
-  - `fieldValuesId`: Unique identifier for each field value.
-  - `itemId`: Identifier of the associated entity (e.g., userId for users, cohortId for cohorts).
-  - `fieldId`: Identifier of the field.
-  - `createdAt`: Timestamp for creation.
-  - `updatedAt`: Timestamp for last update.
-  - `createdBy`: Creator of the field value.
-  - `updatedBy`: Last updater of the field value.
+
+{| class="wikitable"
+|-
+! Column !! Data Type !! Description
+|-
+| value || character varying || Value of the field.
+|-
+| fieldValuesId || uuid || Unique identifier for each field value.
+|-
+| itemId || uuid || Identifier of the associated entity (e.g., userId for users, cohortId for cohorts).
+|-
+| fieldId || uuid || Identifier of the field.
+|-
+| createdAt || timestamp with time zone || Timestamp for creation.
+|-
+| updatedAt || timestamp with time zone || Timestamp for last update.
+|-
+| createdBy || uuid || Creator of the field value.
+|-
+| updatedBy || uuid || Last updater of the field value.
+|}
 
 === Fields Table ===
-Defines the properties of each field.
-* **Columns:**
-  - `fieldId`: Unique identifier for the field.
-  - `assetId`: Asset identifier.
-  - `context`: Context of the field.
-  - `groupId`: Group identifier.
-  - `name`: Name of the field.
-  - `label`: Label for the field.
-  - `defaultValue`: Default value of the field.
-  - `type`: Type of the field.
-  - `note`: Additional notes.
-  - `description`: Description of the field.
-  - `state`: State of the field.
-  - `required`: Indicates if the field is required.
-  - `ordering`: Ordering of the field.
-  - `metadata`: Metadata associated with the field.
-  - `access`: Access level for the field.
-  - `onlyUseInSubform`: Indicates if the field is used only in subforms.
-  - `tenantId`: Identifier of the tenant.
-  - `createdAt`: Timestamp for creation.
-  - `updatedAt`: Timestamp for last update.
-  - `createdBy`: Creator of the field.
-  - `updatedBy`: Last updater of the field.
-  - `contextId`: Context identifier.
-  - `render`: Render type for the field.
-  - `contextType`: Type of the context.
-  - `fieldParams`: Additional parameters for the field.
+
+{| class="wikitable"
+|-
+! Column !! Data Type !! Description
+|-
+| fieldId || uuid || Unique identifier for the field.
+|-
+| assetId || character varying || Asset identifier.
+|-
+| context || character varying || Context of the field.
+|-
+| groupId || character varying || Group identifier.
+|-
+| name || character varying || Name of the field.
+|-
+| label || character varying || Label for the field.
+|-
+| defaultValue || character varying || Default value of the field.
+|-
+| type || character varying || Type of the field.
+|-
+| note || text || Additional notes.
+|-
+| description || text || Description of the field.
+|-
+| state || text || State of the field.
+|-
+| required || boolean || Indicates if the field is required.
+|-
+| ordering || integer || Ordering of the field.
+|-
+| metadata || text || Metadata associated with the field.
+|-
+| access || character varying || Access level for the field.
+|-
+| onlyUseInSubform || boolean || Indicates if the field is used only in subforms.
+|-
+| tenantId || uuid || Identifier of the tenant.
+|-
+| createdAt || timestamp with time zone || Timestamp for creation.
+|-
+| updatedAt || timestamp with time zone || Timestamp for last update.
+|-
+| createdBy || character varying || Creator of the field.
+|-
+| updatedBy || character varying || Last updater of the field.
+|-
+| contextId || uuid || Context identifier.
+|-
+| render || character varying || Render type for the field.
+|-
+| contextType || character varying || Type of the context.
+|-
+| fieldParams || jsonb || Additional parameters for the field.
+|}
 
 === Users Table ===
-Stores information about users.
-* **Columns:**
-  - `userId`: Unique identifier for the user.
-  - `username`: Username of the user.
-  - `name`: Name of the user.
-  - `role`: Role of the user.
-  - `dob`: Date of birth of the user.
-  - `email`: Email address of the user.
-  - `district`: District of the user.
-  - `state`: State of the user.
-  - `address`: Address of the user.
-  - `pincode`: Pincode of the user.
-  - `createdAt`: Timestamp for creation.
-  - `updatedAt`: Timestamp for last update.
-  - `mobile`: Mobile number of the user.
-  - `createdBy`: Creator of the user.
-  - `updatedBy`: Last updater of the user.
-  - `tenantId`: Identifier of the tenant.
-  - `status`: Status of the user.
+
+{| class="wikitable"
+|-
+! Column !! Data Type !! Description
+|-
+| userId || uuid || Unique identifier for the user.
+|-
+| username || character varying || Username of the user.
+|-
+| name || character varying || Name of the user.
+|-
+| role || character varying || Role of the user.
+|-
+| dob || date || Date of birth of the user.
+|-
+| email || character varying || Email address of the user.
+|-
+| district || character varying || District of the user.
+|-
+| state || character varying || State of the user.
+|-
+| address || text || Address of the user.
+|-
+| pincode || character varying || Pincode of the user.
+|-
+| createdAt || timestamp with time zone || Timestamp for creation.
+|-
+| updatedAt || timestamp with time zone || Timestamp for last update.
+|-
+| mobile || numeric || Mobile number of the user.
+|-
+| createdBy || uuid || Creator of the user.
+|-
+| updatedBy || uuid || Last updater of the user.
+|-
+| tenantId || uuid || Identifier of the tenant.
+|-
+| status || boolean || Status of the user.
+|}
 
 === Cohort Table ===
-Stores information about cohorts.
-* **Columns:**
-  - `cohortId`: Unique identifier for the cohort.
-  - `createdAt`: Timestamp for creation.
-  - `updatedAt`: Timestamp for last update.
-  - `attendanceCaptureImage`: Indicates if attendance capture image is enabled.
-  - `parentId`: Parent identifier.
-  - `name`: Name of the cohort.
-  - `type`: Type of the cohort.
-  - `image`: Image associated with the cohort.
-  - `referenceId`: Reference identifier.
-  - `metadata`: Metadata associated with the cohort.
-  - `tenantId`: Identifier of the tenant.
-  - `programId`: Program identifier.
-  - `createdBy`: Creator of the cohort.
-  - `updatedBy`: Last updater of the cohort.
-  - `status`: Status of the cohort.
+
+{| class="wikitable"
+|-
+! Column !! Data Type !! Description
+|-
+| cohortId || uuid || Unique identifier for the cohort.
+|-
+| createdAt || timestamp with time zone || Timestamp for creation.
+|-
+| updatedAt || timestamp with time zone || Timestamp for last update.
+|-
+| attendanceCaptureImage || boolean || Indicates if attendance capture image is enabled.
+|-
+| parentId || character varying || Parent identifier.
+|-
+| name || character varying || Name of the cohort.
+|-
+| type || character varying || Type of the cohort.
+|-
+| image || character varying || Image associated with the cohort.
+|-
+| referenceId || character varying || Reference identifier.
+|-
+| metadata || character varying || Metadata associated with the cohort.
+|-
+| tenantId || uuid || Identifier of the tenant.
+|-
+| programId || character varying || Program identifier.
+|-
+| createdBy || uuid || Creator of the cohort.
+|-
+| updatedBy || uuid || Last updater of the cohort.
+|-
+| status || boolean || Status of the cohort.
+|}
 
 == Implementation Details ==
 * Utilize the provided database schema to implement the generic field entity system in your application.
