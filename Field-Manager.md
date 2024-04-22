@@ -1,80 +1,98 @@
-#  Generic Field Entity with FieldValues =
+= Generic Field Entity with FieldValues =
 
-##  Overview
+== Overview ==
 The generic field entity system provides a flexible way to manage different types of data across various entities. It utilizes the FieldValues table to store values associated with specific fields, identified by their unique field IDs. These fields can be utilized with different entities, such as users, cohorts, and more.
 
-## Database Schema
+== Database Schema ==
 
-### FieldValues Table
+=== FieldValues Table ===
 | Column Name           | Data Type         | Description                                              |
 |-----------------------|-------------------|----------------------------------------------------------|
-| value                 | character varying | Value of the field.                                      |
+| value                 | VARCHAR           | Value of the field.                                      |
 | fieldValuesId         | uuid              | Unique identifier for each field value.                  |
 | itemId                | uuid              | Identifier of the associated entity (e.g., userId for users, cohortId for cohorts). |
 | fieldId               | uuid              | Identifier of the field.                                  |
-| createdAt             | timestamp with time zone | Timestamp for creation.                           |
-| updatedAt             | timestamp with time zone | Timestamp for last update.                        |
+| createdAt             | TIMESTAMP         | Timestamp for creation.                           |
+| updatedAt             | TIMESTAMP         | Timestamp for last update.                        |
 | createdBy             | uuid              | Creator of the field value.                              |
 | updatedBy             | uuid              | Last updater of the field value.                         |
 
-### Fields Table 
+=== Fields Table ===
 | Column Name           | Data Type         | Description                                              |
 |-----------------------|-------------------|----------------------------------------------------------|
 | fieldId               | uuid              | Unique identifier for the field.                          |
-| assetId               | character varying | Asset identifier.                                        |
-| context               | character varying | Context of the field.                                    |
-| groupId               | character varying | Group identifier.                                        |
-| name                  | character varying | Name of the field.                                       |
-| label                 | character varying | Label for the field.                                      |
-| defaultValue          | character varying | Default value of the field.                              |
-| type                  | character varying | Type of the field.                                       |
-| note                  | text              | Additional notes.                                        |
-| description           | text              | Description of the field.                                |
-| state                 | text              | State of the field.                                      |
-| required              | boolean           | Indicates if the field is required.                      |
-| ordering              | integer           | Ordering of the field.                                   |
-| metadata              | text              | Metadata associated with the field.                       |
-| access                | character varying | Access level for the field.                              |
-| onlyUseInSubform      | boolean           | Indicates if the field is used only in subforms.         |
+| assetId               | VARCHAR           | Asset identifier.                                        |
+| context               | VARCHAR           | Context of the field.                                    |
+| groupId               | VARCHAR           | Group identifier.                                        |
+| name                  | VARCHAR           | Name of the field.                                       |
+| label                 | VARCHAR           | Label for the field.                                      |
+| defaultValue          | VARCHAR           | Default value of the field.                              |
+| type                  | VARCHAR           | Type of the field.                                       |
+| note                  | TEXT              | Additional notes.                                        |
+| description           | TEXT              | Description of the field.                                |
+| state                 | TEXT              | State of the field.                                      |
+| required              | BOOLEAN           | Indicates if the field is required.                      |
+| ordering              | INTEGER           | Ordering of the field.                                   |
+| metadata              | TEXT              | Metadata associated with the field.                       |
+| access                | VARCHAR           | Access level for the field.                              |
+| onlyUseInSubform      | BOOLEAN           | Indicates if the field is used only in subforms.         |
 | tenantId              | uuid              | Identifier of the tenant.                                |
-| createdAt             | timestamp with time zone | Timestamp for creation.                           |
-| updatedAt             | timestamp with time zone | Timestamp for last update.                        |
-| createdBy             | character varying | Creator of the field.                                    |
-| updatedBy             | character varying | Last updater of the field.                               |
+| createdAt             | TIMESTAMP         | Timestamp for creation.                           |
+| updatedAt             | TIMESTAMP         | Timestamp for last update.                        |
+| createdBy             | VARCHAR           | Creator of the field.                                    |
+| updatedBy             | VARCHAR           | Last updater of the field.                               |
 | contextId             | uuid              | Context identifier.                                      |
-| render                | character varying | Render type for the field.                               |
-| contextType           | character varying | Type of the context.                                     |
-| fieldParams           | jsonb             | Additional parameters for the field.                     |
+| render                | VARCHAR           | Render type for the field.                               |
+| contextType           | VARCHAR           | Type of the context.                                     |
+| fieldParams           | JSONB             | Additional parameters for the field.                     |
 
-### Users Table ###
+=== Users Table ===
 | Column Name           | Data Type         | Description                                              |
 |-----------------------|-------------------|----------------------------------------------------------|
 | userId                | uuid              | Unique identifier for the user.                          |
-| username              | character varying | Username of the user.                                    |
-| name                  | character varying | Name of the user.                                        |
-| role                  | character varying | Role of the user.                                        |
-| dob                   | date              | Date of birth of the user.                               |
-| email                 | character varying | Email address of the user.                               |
-| district              | character varying | District of the user.                                    |
-| state                 | character varying | State of the user.                                       |
-| address               | text              | Address of the user.                                     |
-| pincode               | character varying | Pincode of the user.                                     |
-| createdAt             | timestamp with time zone | Timestamp for creation.                           |
-| updatedAt             | timestamp with time zone | Timestamp for last update.                        |
-| mobile                | numeric           | Mobile number of the user.                               |
+| username              | VARCHAR           | Username of the user.                                    |
+| name                  | VARCHAR           | Name of the user.                                        |
+| role                  | VARCHAR           | Role of the user.                                        |
+| dob                   | DATE              | Date of birth of the user.                               |
+| email                 | VARCHAR           | Email address of the user.                               |
+| district              | VARCHAR           | District of the user.                                    |
+| state                 | VARCHAR           | State of the user.                                       |
+| address               | TEXT              | Address of the user.                                     |
+| pincode               | VARCHAR           | Pincode of the user.                                     |
+| createdAt             | TIMESTAMP         | Timestamp for creation.                           |
+| updatedAt             | TIMESTAMP         | Timestamp for last update.                        |
+| mobile                | NUMERIC           | Mobile number of the user.                               |
 | createdBy             | uuid              | Creator of the user.                                     |
 | updatedBy             | uuid              | Last updater of the user.                                |
 | tenantId              | uuid              | Identifier of the tenant.                                |
-| status                | boolean           | Status of the user.                                      |
+| status                | BOOLEAN           | Status of the user.                                      |
 
+=== Cohort Table ===
+| Column Name           | Data Type         | Description                                              |
+|-----------------------|-------------------|----------------------------------------------------------|
+| cohortId              | uuid              | Unique identifier for the cohort.                        |
+| name                  | VARCHAR           | Name of the cohort.                                      |
+| type                  | VARCHAR           | Type of the cohort.                                      |
+| createdAt             | TIMESTAMP         | Timestamp indicating when the cohort was created. |
+| updatedAt             | TIMESTAMP         | Timestamp indicating when the cohort was last updated. |
+| attendanceCaptureImage| BOOLEAN           | Indicates whether attendance capture images are enabled. |
+| parentId              | VARCHAR           | ID of the parent cohort (if any).                        |
+| image                 | VARCHAR           | Path to an image associated with the cohort.             |
+| referenceId           | VARCHAR           | Reference ID for the cohort.                              |
+| metadata              | VARCHAR           | Additional metadata related to the cohort.               |
+| tenantId              | uuid              | Foreign key referencing the Tenants table.                |
+| programId             | VARCHAR           | ID of the program associated with the cohort.            |
+| createdBy             | uuid              | ID of the user who created the cohort.                   |
+| updatedBy             | uuid              | ID of the user who last updated the cohort.              |
+| status                | BOOLEAN           | Indicates whether the cohort is active or not.           |
 
-## Implementation Details
+== Implementation Details ==
 * Utilize the provided database schema to implement the generic field entity system in your application.
 * Ensure proper handling of field values associated with different entities.
 * Implement CRUD operations for managing fields, field values, users, and cohorts.
 * Incorporate necessary validation and access control mechanisms to maintain data integrity and security.
 
-## Conclusion
+== Conclusion ==
 The generic field entity system with FieldValues provides a versatile solution for managing diverse data requirements across various entities. By adhering to the provided schema and implementation guidelines, you can effectively incorporate this system into your application, ensuring efficient data management and flexibility.
 
-This documentation serves as a comprehensive guide for understanding and implementing the generic field entity system with FieldValues. For further assistance or inquiries, please refer to the provided contact information.
+This documentation serves as a comprehensive guide for understanding and implementing the generic field entity system with FieldValues. For further assistance or inquiries, please refer to the provided contact
