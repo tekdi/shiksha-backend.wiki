@@ -43,4 +43,6 @@ This table stores personally identifiable information (PII) of users.
 ### DB Design
 The database design involves creating two tables: Users and UserPII. Users table stores general user information while UserPII table stores sensitive personally identifiable information (PII) of users. This separation ensures better data management, access control, and compliance with privacy regulations.
 
+**Note - At present, both User Personally Identifiable Information (PII) and User Details are stored in the same table. However, we intend to address this by planning for separate storage in the future.**
+
 ---
