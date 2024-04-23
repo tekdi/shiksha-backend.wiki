@@ -1,4 +1,4 @@
-# Tenants Table
+# Tenants
 
 ## Description
 The `Tenants` table stores information about tenants in the system.
