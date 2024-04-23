@@ -47,11 +47,10 @@ The database design involves creating two tables: Users and UserPII. Users table
 
 ---
 
-
-![ER Final 2](https://github.com/tekdi/shiksha-backend/assets/8510258/201b18b0-e1ef-416d-be0c-ca12484b0cd9)
-
 [Cohort Management](https://github.com/tekdi/shiksha-backend/wiki/Cohort-Management)
 
 [Generic Field Entity with FieldValues](https://github.com/tekdi/shiksha-backend/wiki/Generic-Field-Entity-with-FieldValues)
 
 [Tenants](https://github.com/tekdi/shiksha-backend/wiki/Tenants)
+
+![ER Final 2](https://github.com/tekdi/shiksha-backend/assets/8510258/201b18b0-e1ef-416d-be0c-ca12484b0cd9)
