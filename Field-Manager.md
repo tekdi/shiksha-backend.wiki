@@ -1,13 +1,13 @@
 # Generic Field Entity with FieldValues
 
 ## Problem Statement
-The integration of a generic field entity system with FieldValues is essential to facilitate the flexible management of various data types across different entities.
+The integration of a generic field entity system with FieldValues is essential to facilitate the flexible management of various data types across different entities. There is a need to establish a robust framework that allows for seamless handling of field values associated with diverse entities like users, cohorts, and more.
 
 ## Approach
-The approach involves utilizing the FieldValues table to store values associated with specific fields, enabling their usage across diverse entities such as users, cohorts, and more.
+To address this challenge, the approach involves leveraging the FieldValues table to store values linked to specific fields. By establishing this centralized repository, data from different entities can be efficiently managed and accessed. This approach ensures consistency and scalability in handling various data types across multiple entities.
 
 ## Solution
-The solution consists of implementing a database schema comprising tables for FieldValues, Fields, Users, and Cohorts, each serving a specific purpose in managing data related to the entities.
+The solution entails implementing a comprehensive database schema comprising tables for FieldValues, Fields, Users, and Cohorts. Each table serves a distinct purpose in managing data related to the corresponding entity. By utilizing this schema, developers can effectively manage and manipulate data across different entities, ensuring seamless integration and efficient data management.
 
 ## Database Schema
 
@@ -52,19 +52,7 @@ The solution consists of implementing a database schema comprising tables for Fi
 | contextType           | VARCHAR           | Type of the context.                                     |
 | fieldParams           | JSONB             | Additional parameters for the field.                     |
 
-
 You can find more details about Cohort Management and User Management as below.
 
 1. [Cohort Management](https://github.com/tekdi/shiksha-backend/wiki/Cohort-Management)
 2. [User Management](https://github.com/tekdi/shiksha-backend/wiki/User-Management)
-
-## Implementation Details
-- Utilize the provided database schema to implement the generic field entity system in your application.
-- Ensure proper handling of field values associated with different entities.
-- Implement CRUD operations for managing fields, field values, users, and cohorts.
-- Incorporate necessary validation and access control mechanisms to maintain data integrity and security.
-
-## Conclusion
-The generic field entity system with FieldValues provides a versatile solution for managing diverse data requirements across various entities. By adhering to the provided schema and implementation guidelines, you can effectively incorporate this system into your application, ensuring efficient data management and flexibility.
-
-This documentation serves as a comprehensive guide for understanding and implementing the generic field entity system with FieldValues. For further assistance or inquiries, please refer to the provided contact information.
