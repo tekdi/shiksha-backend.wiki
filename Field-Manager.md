@@ -73,24 +73,7 @@ The solution consists of implementing a database schema comprising tables for Fi
 | tenantId              | uuid              | Identifier of the tenant.                                |
 | status                | BOOLEAN           | Status of the user.                                      |
 
-### Cohort Table
-| Column Name           | Data Type         | Description                                              |
-|-----------------------|-------------------|----------------------------------------------------------|
-| cohortId              | uuid              | Unique identifier for the cohort.                        |
-| name                  | VARCHAR           | Name of the cohort.                                      |
-| type                  | VARCHAR           | Type of the cohort.                                      |
-| createdAt             | TIMESTAMP         | Timestamp indicating when the cohort was created.        |
-| updatedAt             | TIMESTAMP         | Timestamp indicating when the cohort was last updated.   |
-| attendanceCaptureImage| BOOLEAN           | Indicates whether attendance capture images are enabled.|
-| parentId              | VARCHAR           | ID of the parent cohort (if any).                        |
-| image                 | VARCHAR           | Path to an image associated with the cohort.             |
-| referenceId           | VARCHAR           | Reference ID for the cohort.                             |
-| metadata              | VARCHAR           | Additional metadata related to the cohort.               |
-| tenantId              | uuid              | Foreign key referencing the Tenants table.               |
-| programId             | VARCHAR           | ID of the program associated with the cohort.            |
-| createdBy             | uuid              | ID of the user who created the cohort.                   |
-| updatedBy             | uuid              | ID of the user who last updated the cohort.              |
-| status                | BOOLEAN           | Indicates whether the cohort is active or not.           |
+You can find more details about [https://github.com/tekdi/shiksha-backend/wiki/Cohort-Management](https://github.com/tekdi/shiksha-backend/wiki/Cohort-Management)
 
 ## Implementation Details
 - Utilize the provided database schema to implement the generic field entity system in your application.
