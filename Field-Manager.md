@@ -52,28 +52,11 @@ The solution consists of implementing a database schema comprising tables for Fi
 | contextType           | VARCHAR           | Type of the context.                                     |
 | fieldParams           | JSONB             | Additional parameters for the field.                     |
 
-### Users Table
-| Column Name           | Data Type         | Description                                              |
-|-----------------------|-------------------|----------------------------------------------------------|
-| userId                | uuid              | Unique identifier for the user.                          |
-| username              | VARCHAR           | Username of the user.                                    |
-| name                  | VARCHAR           | Name of the user.                                        |
-| role                  | VARCHAR           | Role of the user.                                        |
-| dob                   | DATE              | Date of birth of the user.                               |
-| email                 | VARCHAR           | Email address of the user.                               |
-| district              | VARCHAR           | District of the user.                                    |
-| state                 | VARCHAR           | State of the user.                                       |
-| address               | TEXT              | Address of the user.                                     |
-| pincode               | VARCHAR           | Pincode of the user.                                     |
-| createdAt             | TIMESTAMP         | Timestamp for creation.                                   |
-| updatedAt             | TIMESTAMP         | Timestamp for last update.                                |
-| mobile                | NUMERIC           | Mobile number of the user.                               |
-| createdBy             | uuid              | Creator of the user.                                     |
-| updatedBy             | uuid              | Last updater of the user.                                |
-| tenantId              | uuid              | Identifier of the tenant.                                |
-| status                | BOOLEAN           | Status of the user.                                      |
 
-You can find more details about [https://github.com/tekdi/shiksha-backend/wiki/Cohort-Management](https://github.com/tekdi/shiksha-backend/wiki/Cohort-Management)
+You can find more details about Cohort Management and User Management as below.
+
+1. [Cohort Management](https://github.com/tekdi/shiksha-backend/wiki/Cohort-Management)
+2. [User Management](https://github.com/tekdi/shiksha-backend/wiki/User-Management)
 
 ## Implementation Details
 - Utilize the provided database schema to implement the generic field entity system in your application.
