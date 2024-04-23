@@ -45,3 +45,12 @@ We will design and implement a database schema to store information about cohort
 | updatedBy             | UUID              | ID of the user who last updated the membership            |
 
 This design will allow for efficient management of cohorts and their members, providing a robust solution for organizing and tracking users within different contexts.
+
+[Cohort Management](https://github.com/tekdi/shiksha-backend/wiki/Cohort-Management)
+
+[Generic Field Entity with FieldValues](https://github.com/tekdi/shiksha-backend/wiki/Generic-Field-Entity-with-FieldValues)
+
+[Tenants](https://github.com/tekdi/shiksha-backend/wiki/Tenants)
+
+![ER Final 2](https://github.com/tekdi/shiksha-backend/assets/8510258/59429a9c-a8d9-4391-893c-19bb3ba563f1)
+
