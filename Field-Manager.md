@@ -4,7 +4,7 @@
 The integration of a generic field entity system with FieldValues is essential to facilitate the flexible management of various data types across different entities. There is a need to establish a robust framework that allows for seamless handling of field values associated with diverse entities like users, cohorts, and more.
 
 ## Approach
-To address this challenge, the approach involves leveraging the FieldValues table to store values linked to specific fields. By establishing this centralized repository, data from different entities can be efficiently managed and accessed. This approach ensures consistency and scalability in handling various data types across multiple entities.
+To overcome this challenge, we adopt an approach where we generate fields for any entity, utilizing field types and parameters to render the corresponding field types using front-end libraries. Additionally, we leverage the FieldValues table to store values associated with specific fields. Establishing this centralized repository allows for efficient management and access of data from different entities, ensuring consistency and scalability in handling various data types across multiple entities.
 
 ## Solution
 The solution entails implementing a comprehensive database schema comprising tables for FieldValues, Fields, Users, and Cohorts. Each table serves a distinct purpose in managing data related to the corresponding entity. By utilizing this schema, developers can effectively manage and manipulate data across different entities, ensuring seamless integration and efficient data management.
