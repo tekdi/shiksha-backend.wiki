@@ -46,3 +46,11 @@ The database design involves creating two tables: Users and UserPII. Users table
 **Note - At present, both User Personally Identifiable Information (PII) and User Details are stored in the same table. However, we intend to address this by planning for separate storage in the future.**
 
 ---
+
+![ER Final 2](https://github.com/tekdi/shiksha-backend/assets/8510258/54d618bd-abf7-4d95-8ab3-2198d91b3943)
+
+[Cohort Management](https://github.com/tekdi/shiksha-backend/wiki/Cohort-Management)
+
+[Generic Field Entity with FieldValues](https://github.com/tekdi/shiksha-backend/wiki/Generic-Field-Entity-with-FieldValues)
+
+[Tenants](https://github.com/tekdi/shiksha-backend/wiki/Tenants)
