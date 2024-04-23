@@ -56,3 +56,4 @@ You can find more details about Cohort Management and User Management as below.
 
 1. [Cohort Management](https://github.com/tekdi/shiksha-backend/wiki/Cohort-Management)
 2. [User Management](https://github.com/tekdi/shiksha-backend/wiki/User-Management)
+![ER Final 2](https://github.com/tekdi/shiksha-backend/assets/8510258/edb73136-10fa-49b6-b0f2-72e1a881e5d8)
