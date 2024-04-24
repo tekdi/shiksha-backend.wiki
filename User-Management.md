@@ -9,6 +9,8 @@ To address the problem statement, we have opted for a modularized approach where
 ## Solution
 The solution involves creating two database tables: Users and UserPII.
 
+**Note - At present, both User Personally Identifiable Information (PII) and User Details are stored in the same table. However, we intend to address this by planning for separate storage in the future.**
+
 ### Users Table
 This table stores general user information excluding sensitive personally identifiable information (PII).
 
