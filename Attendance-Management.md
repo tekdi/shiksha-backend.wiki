@@ -4,12 +4,6 @@
 
 The `Attendance` table is designed to store attendance records with contextual data and user information.
 
-### Schema Definition
-
-Certainly! I'll integrate the constraints and indexes into the column table in the Markdown document to provide a consolidated view of the schema information. This will make it easier to understand the relationships and uniqueness enforced on each column.
-
-Here’s the updated GitHub wiki page:
-
 ```markdown
 # Attendance Service Database Schema
 
