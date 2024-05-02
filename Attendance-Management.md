@@ -42,5 +42,4 @@ The `Attendance` table is designed to store attendance records with contextual d
 | latitude         | double precision            | Geographical latitude where the attendance was recorded | None                      | None                                                | None                                           |
 | longitude        | double precision            | Geographical longitude where the attendance was recorded| None                      | None                                                | None                                           |
 | createdBy        | uuid                        | ID of the user who created the attendance record        | None                      |
-None                                                | None                                           |
 | updatedBy        | uuid                        | ID of the user who last updated the attendance record   | None                      | None                                                | None                                           |
