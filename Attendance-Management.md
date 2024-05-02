@@ -42,15 +42,5 @@ The `Attendance` table is designed to store attendance records with contextual d
 | latitude         | double precision            | Geographical latitude where the attendance was recorded | None                      | None                                                | None                                           |
 | longitude        | double precision            | Geographical longitude where the attendance was recorded| None                      | None                                                | None                                           |
 | createdBy        | uuid                        | ID of the user who created the attendance record        | None                      |
-
 None                                                | None                                           |
 | updatedBy        | uuid                        | ID of the user who last updated the attendance record   | None                      | None                                                | None                                           |
-
-### Indexes
-
-- **Unique Index on attendanceId**: Ensures that each attendance record has a unique identifier.
-
-This design provides a robust framework for tracking attendance effectively across various settings and ensures data integrity and reliability.
-```
-
-This revised document is well-structured to explain the problem, approach, solution, and database design in a clear and organized manner.
