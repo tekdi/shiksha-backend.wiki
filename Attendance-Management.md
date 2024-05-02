@@ -20,39 +20,6 @@ The `Attendance` table is designed to store attendance records with contextual d
 
 #### Schema Definition
 
-```sql
-CREATE TABLE IF NOT EXISTS public."Attendance"
-(
-    "attendanceId" uuid NOT NULL DEFAULT gen_random_uuid(),
-    attendance character varying NOT NULL,
-    remark character varying,
-    image character varying,
-    "metaData" character varying,
-    "syncTime" character varying,
-    session character varying,
-    "contextId" uuid,
-    "contextType" character varying,
-    "createdAt" timestamp with time zone DEFAULT now(),
-    "updatedAt" timestamp with time zone DEFAULT now(),
-    "tenantId" uuid NOT NULL,
-    "userId" uuid NOT NULL,
-    "attendanceDate" date NOT NULL DEFAULT now(),
-    latitude double precision,
-    longitude double precision,
-    "createdBy" uuid,
-    "updatedBy" uuid,
-    CONSTRAINT "Attendance_pkey" PRIMARY KEY ("attendanceDate", "userId"),
-    CONSTRAINT "Attendance_attendanceId_key" UNIQUE ("attendanceId"),
-    CONSTRAINT "Attendance_tenantId_fkey" FOREIGN KEY ("tenantId")
-        REFERENCES public."Tenants" ("tenantId") MATCH SIMPLE
-        ON UPDATE CASCADE
-        ON DELETE CASCADE,
-    CONSTRAINT "Attendance_userId_fkey" FOREIGN KEY ("userId")
-        REFERENCES public."Users" ("userId") MATCH SIMPLE
-        ON UPDATE CASCADE
-        ON DELETE CASCADE
-)
-```
 
 #### Columns and Constraints
 
@@ -76,7 +43,7 @@ CREATE TABLE IF NOT EXISTS public."Attendance"
 | longitude        | double precision            | Geographical longitude where the attendance was recorded| None                      | None                                                | None                                           |
 | createdBy        | uuid                        | ID of the user who created the attendance record        | None                      |
 
- None                                                | None                                           |
+None                                                | None                                           |
 | updatedBy        | uuid                        | ID of the user who last updated the attendance record   | None                      | None                                                | None                                           |
 
 ### Indexes
