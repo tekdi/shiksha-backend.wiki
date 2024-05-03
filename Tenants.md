@@ -20,3 +20,4 @@ The `Tenants` table stores information about tenants in the system.
 | domain       | varchar(255)                 | UNIQUE, NOT NULL     | The domain associated with the tenant.       |
 | created_at   | timestamp with time zone     | NOT NULL, DEFAULT    | The date and time the tenant was created.    |
 | updated_at   | timestamp with time zone     | NOT NULL, DEFAULT    | The date and time the tenant was last updated. |
+| params       | JSONB                        |                      | Handle tenant-specific configurations.       |
