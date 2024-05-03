@@ -43,10 +43,10 @@ The solution entails implementing a comprehensive database schema comprising tab
 | access                | VARCHAR           | Access level for the field.                              |
 | onlyUseInSubform      | BOOLEAN           | Indicates if the field is used only in subforms.         |
 | tenantId              | uuid              | Identifier of the tenant.                                |
-| createdAt             | TIMESTAMP         | Timestamp for creation.                                   |
-| updatedAt             | TIMESTAMP         | Timestamp for last update.                                |
-| createdBy             | VARCHAR           | Creator of the field.                                    |
-| updatedBy             | VARCHAR           | Last updater of the field.                               |
+| created_at            | TIMESTAMP         | Timestamp for creation.                                   |
+| updated_at            | TIMESTAMP         | Timestamp for last update.                                |
+| created_by            | VARCHAR           | Creator of the field.                                    |
+| updated_by            | VARCHAR           | Last updater of the field.                               |
 | contextId             | uuid              | Context identifier.                                      |
 | render                | VARCHAR           | Render type for the field.                               |
 | contextType           | VARCHAR           | Type of the context.                                     |
