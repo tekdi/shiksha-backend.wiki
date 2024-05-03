@@ -26,6 +26,8 @@ We will design and implement a database schema to store information about cohort
 | updatedBy             | UUID              | ID of the user who last updated the cohort               |
 | createdAt             | TIMESTAMP         | Timestamp indicating when the cohort was created         |
 | updatedAt             | TIMESTAMP         | Timestamp indicating when the cohort was last updated    |
+| params                | JSONB             | The parameters, such as attendanceCaptureEnabled, will be stored in JSON format under 'params'.
+  |
 | status                | BOOLEAN           | Indicates whether the cohort is active or not            |
 
 #### Cohort Members Table
@@ -33,12 +35,12 @@ We will design and implement a database schema to store information about cohort
 | Column Name           | Data Type         | Description                                               |
 |-----------------------|-------------------|-----------------------------------------------------------|
 | cohortMembershipId    | UUID              | Primary key                                               |
-| createdAt             | DATE              | Date when the membership was created                      |
-| updatedAt             | DATE              | Date when the membership was last updated                 |
 | cohortId              | UUID              | Foreign key referencing the Cohort table                  |
 | userId                | UUID              | Foreign key referencing the Users table                   |
 | createdBy             | UUID              | ID of the user who created the membership                 |
 | updatedBy             | UUID              | ID of the user who last updated the membership            |
+| createdAt             | DATE              | Date when the membership was created                      |
+| updatedAt             | DATE              | Date when the membership was last updated                 |
 
 This design will allow for efficient management of cohorts and their members, providing a robust solution for organizing and tracking users within different contexts.
 
