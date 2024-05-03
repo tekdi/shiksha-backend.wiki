@@ -1,5 +1,3 @@
-# Attendance Service Documentation
-
 ## Problem Statement
 
 Organizations need a robust system to track and manage the attendance of individuals across various contexts (e.g., events, classes). This system must handle diverse scenarios, ensure accuracy, and support contextual data.
