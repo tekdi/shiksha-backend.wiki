@@ -32,7 +32,6 @@ Implement a user management system with a focus on security, scalability, and co
 | user_id     | uuid              | Unique identifier for the user                            | None          | PRIMARY KEY               | Primary Index|
 | username    | varchar(255)      | Username for the user                                     | None          | NOT NULL, UNIQUE          | Unique Index |
 | name        | varchar(400)      | Full name of the user                                     | None          | NOT NULL                  |              |
-| role        | varchar(255)      | Role assigned to the user                                 | None          | NOT NULL                  |              |
 | dob         | date              | Date of birth of the user                                 | None          |                           |              |
 | email       | varchar(255)      | Email address of the user                                 | None          |                           |              |
 | district    | varchar(255)      | District where the user resides                           | None          |                           |              |
