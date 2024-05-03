@@ -27,7 +27,7 @@ We will design and implement a database schema to store information about cohort
 | createdAt             | TIMESTAMP         | Timestamp indicating when the cohort was created         |
 | updatedAt             | TIMESTAMP         | Timestamp indicating when the cohort was last updated    |
 | params                | JSONB             | The parameters, such as attendanceCaptureEnabled, will be stored in JSON format under 'params'.
-  | | status                | BOOLEAN           | Indicates whether the cohort is active or not            |
+  | status                | BOOLEAN           | Indicates whether the cohort is active or not            |
 
 #### Cohort Members Table
 
