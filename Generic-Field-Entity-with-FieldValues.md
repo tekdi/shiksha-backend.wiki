@@ -30,7 +30,6 @@ The solution entails implementing a comprehensive database schema comprising tab
 | created_by            | uuid              | Creator of the field.                                    |
 | updated_by            | uuid              | Last updater of the field.                               |
 | contextId             | uuid              | Context identifier.                                      |
-| render                | VARCHAR           | Render type for the field.                               |
 | contextType           | VARCHAR           | Type of the context.                                     |
 | fieldParams           | JSONB             | Additional parameters for the field.                     |
 
