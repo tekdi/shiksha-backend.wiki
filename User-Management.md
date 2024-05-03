@@ -2,7 +2,7 @@
 
 ## Problem Statement
 
-As our platform expands, managing an increasing number of user records, each associated with multiple programs (tenants), becomes increasingly complex. The system needs to efficiently handle user-specific configurations, ensure data security, maintain data integrity, and comply with global data protection regulations.
+As our platform expands, managing an increasing number of user records, users may associated with multiple programs (tenants). The system needs to efficiently handle user-specific configurations, ensure data security, maintain data integrity, and comply with global data protection regulations.
 
 ## Approach
 
