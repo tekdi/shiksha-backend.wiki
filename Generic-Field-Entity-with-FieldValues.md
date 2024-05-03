@@ -24,7 +24,6 @@ The solution entails implementing a comprehensive database schema comprising tab
 | state                 | TEXT              | State of the field.                                      |
 | required              | BOOLEAN           | Indicates if the field is required.                      |
 | ordering              | INTEGER           | Ordering of the field.                                   |
-| onlyUseInSubform      | BOOLEAN           | Indicates if the field is used only in subforms.         |
 | tenantId              | uuid              | Identifier of the tenant.                                |
 | created_at            | TIMESTAMP         | Timestamp for creation.                                   |
 | updated_at            | TIMESTAMP         | Timestamp for last update.                                |
