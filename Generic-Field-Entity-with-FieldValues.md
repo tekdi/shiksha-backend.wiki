@@ -18,7 +18,7 @@ The solution entails implementing a comprehensive database schema comprising tab
 | context               | uuid              | Context of the field.                                    |
 | name                  | VARCHAR           | Name of the field.                                       |
 | label                 | VARCHAR           | Label for the field.                                      |
-| defaultValue          | VARCHAR           | Default value of the field.                              |
+| default_value          | VARCHAR           | Default value of the field.                              |
 | type                  | VARCHAR           | Type of the field.                                       |
 | description           | TEXT              | Description of the field.                                |
 | state                 | TEXT              | State of the field.                                      |
@@ -43,10 +43,10 @@ The solution entails implementing a comprehensive database schema comprising tab
 | fieldValuesId         | uuid              | Unique identifier for each field value.                  |
 | itemId                | uuid              | Identifier of the associated entity (e.g., userId for users, cohortId for cohorts). |
 | fieldId               | uuid              | Identifier of the field.                                  |
-| createdAt             | TIMESTAMP         | Timestamp for creation.                                   |
-| updatedAt             | TIMESTAMP         | Timestamp for last update.                                |
-| createdBy             | uuid              | Creator of the field value.                              |
-| updatedBy             | uuid              | Last updater of the field value.                         |
+| created_at            | TIMESTAMP         | Timestamp for creation.                                   |
+| updated_at            | TIMESTAMP         | Timestamp for last update.                                |
+| created_by            | uuid              | Creator of the field value.                              |
+| updated_by            | uuid              | Last updater of the field value.                         |
 
 
 You can find more details about Cohort Management and User Management as below.
