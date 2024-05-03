@@ -8,16 +8,15 @@ As our platform expands, managing an increasing number of user records, users ma
 
 ### Identification of Requirements
 
-- **Data Security**: Implement robust security measures to protect personally identifiable information (PII).
+- **Data Security**: Implement robust security measures to protect personally identifiable information (PII). We will need to plan it.
 - **Multi-Tenancy Support**: Design the system to handle multiple tenants without data leakage.
 - **Scalability and Performance**: Ensure the database can handle a growing amount of data and user queries efficiently.
-- **Compliance with Regulations**: Adhere to standards such as GDPR and CCPA for user data management.
+- **Compliance with Regulations**: We will need to comply with the DPDP for data protection laws in India.
 
 ### System Design
 
 - **Database Schema**: Create a schema that ensures data integrity and supports complex queries efficiently.
-- **User Authentication and Authorization**: Design secure authentication mechanisms and ensure that users have appropriate access rights.
-- **Data Encryption and Masking**: Apply data encryption at rest and in transit, and mask data where necessary.
+- **User Authentication and Authorization**: We will use Keycloak for authentication and a role-based access control service for authorization.
 
 ## Solution
 
@@ -45,14 +44,6 @@ Implement a user management system with a focus on security, scalability, and co
 | updated_by  | uuid              | Identifier for the user who last updated this record      | None          |                           |              |
 | tenant_id   | uuid              | Identifier linking the user to a specific tenant          | None          | NOT NULL, FOREIGN KEY     | Foreign Key Index|
 | status      | boolean           | Status to indicate if the user is active or inactive      | true          | DEFAULT                   |              |
-
-
-### Features of the Design
-
-- **UUIDs**: Ensure unique and non-sequential identifiers for global uniqueness.
-- **Date and Timestamps**: Capture and maintain accurate records of user creation and updates.
-- **Security**: Enforce data integrity and security with foreign keys, and ensure sensitive data is encrypted.
-- **Compliance**: Designed to meet data protection standards, ensuring that user information is handled securely and responsibly.
 
 
 
