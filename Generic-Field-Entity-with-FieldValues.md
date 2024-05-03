@@ -26,27 +26,23 @@ The solution entails implementing a comprehensive database schema comprising tab
 ### Fields Table
 | Column Name           | Data Type         | Description                                              |
 |-----------------------|-------------------|----------------------------------------------------------|
-| fieldId               | uuid              | Unique identifier for the field.                          |
+| field_id               | uuid              | Unique identifier for the field.                          |
 | assetId               | VARCHAR           | Asset identifier.                                        |
 | context               | VARCHAR           | Context of the field.                                    |
-| groupId               | VARCHAR           | Group identifier.                                        |
 | name                  | VARCHAR           | Name of the field.                                       |
 | label                 | VARCHAR           | Label for the field.                                      |
 | defaultValue          | VARCHAR           | Default value of the field.                              |
 | type                  | VARCHAR           | Type of the field.                                       |
-| note                  | TEXT              | Additional notes.                                        |
 | description           | TEXT              | Description of the field.                                |
 | state                 | TEXT              | State of the field.                                      |
 | required              | BOOLEAN           | Indicates if the field is required.                      |
 | ordering              | INTEGER           | Ordering of the field.                                   |
-| metadata              | TEXT              | Metadata associated with the field.                       |
-| access                | VARCHAR           | Access level for the field.                              |
 | onlyUseInSubform      | BOOLEAN           | Indicates if the field is used only in subforms.         |
 | tenantId              | uuid              | Identifier of the tenant.                                |
 | created_at            | TIMESTAMP         | Timestamp for creation.                                   |
 | updated_at            | TIMESTAMP         | Timestamp for last update.                                |
-| created_by            | VARCHAR           | Creator of the field.                                    |
-| updated_by            | VARCHAR           | Last updater of the field.                               |
+| created_by            | uuid              | Creator of the field.                                    |
+| updated_by            | uuid              | Last updater of the field.                               |
 | contextId             | uuid              | Context identifier.                                      |
 | render                | VARCHAR           | Render type for the field.                               |
 | contextType           | VARCHAR           | Type of the context.                                     |
