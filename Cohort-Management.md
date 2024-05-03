@@ -19,15 +19,13 @@ We will design and implement a database schema to store information about cohort
 | cohortId              | UUID              | Primary key                                              |
 | name                  | VARCHAR           | Name of the cohort                                       |
 | type                  | VARCHAR           | Type of the cohort                                       |
-| createdAt             | TIMESTAMP         | Timestamp indicating when the cohort was created         |
-| updatedAt             | TIMESTAMP         | Timestamp indicating when the cohort was last updated    |
-| attendanceCaptureImage| BOOLEAN           | Indicates whether attendance capture images are enabled  |
 | parentId              | VARCHAR           | ID of the parent cohort (if any)                         |
 | image                 | VARCHAR           | Path to an image associated with the cohort              |
 | tenantId              | UUID              | Foreign key referencing the Tenants table                |
-| programId             | VARCHAR           | ID of the program associated with the cohort             |
 | createdBy             | UUID              | ID of the user who created the cohort                    |
 | updatedBy             | UUID              | ID of the user who last updated the cohort               |
+| createdAt             | TIMESTAMP         | Timestamp indicating when the cohort was created         |
+| updatedAt             | TIMESTAMP         | Timestamp indicating when the cohort was last updated    |
 | status                | BOOLEAN           | Indicates whether the cohort is active or not            |
 
 #### Cohort Members Table
