@@ -26,9 +26,9 @@ The solution entails implementing a comprehensive database schema comprising tab
 ### Fields Table
 | Column Name           | Data Type         | Description                                              |
 |-----------------------|-------------------|----------------------------------------------------------|
-| field_id               | uuid              | Unique identifier for the field.                          |
+| field_id              | uuid             | Unique identifier for the field.                          |
 | assetId               | VARCHAR           | Asset identifier.                                        |
-| context               | VARCHAR           | Context of the field.                                    |
+| context               | uuid              | Context of the field.                                    |
 | name                  | VARCHAR           | Name of the field.                                       |
 | label                 | VARCHAR           | Label for the field.                                      |
 | defaultValue          | VARCHAR           | Default value of the field.                              |
