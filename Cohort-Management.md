@@ -24,8 +24,6 @@ We will design and implement a database schema to store information about cohort
 | attendanceCaptureImage| BOOLEAN           | Indicates whether attendance capture images are enabled  |
 | parentId              | VARCHAR           | ID of the parent cohort (if any)                         |
 | image                 | VARCHAR           | Path to an image associated with the cohort              |
-| referenceId           | VARCHAR           | Reference ID for the cohort                               |
-| metadata              | VARCHAR           | Additional metadata related to the cohort                |
 | tenantId              | UUID              | Foreign key referencing the Tenants table                |
 | programId             | VARCHAR           | ID of the program associated with the cohort             |
 | createdBy             | UUID              | ID of the user who created the cohort                    |
