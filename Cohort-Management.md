@@ -1,4 +1,3 @@
-# Cohort Management
 
 ## Problem Statement
 The system requires a mechanism to manage cohorts, which are groups of users with different contexts, and track the members within each cohort. Additionally, it needs to maintain a record of the roles assigned to each user within a cohort.
