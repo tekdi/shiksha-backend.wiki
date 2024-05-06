@@ -2,15 +2,6 @@
 
 As our platform expands, managing an increasing number of user records, users may associated with multiple programs (tenants). The system needs to efficiently handle user-specific configurations, ensure data security, maintain data integrity, and comply with global data protection regulations.
 
-## Approach
-
-### Identification of Requirements
-
-- **Data Security**: Implement robust security measures to protect personally identifiable information (PII). We will need to plan it.
-- **Multi-Tenancy Support**: Design the system to handle multiple tenants without data leakage.
-- **Scalability and Performance**: Ensure the database can handle a growing amount of data and user queries efficiently.
-- **Compliance with Regulations**: We will need to comply with the DPDP for data protection laws in India.
-
 ### System Design
 
 - **Database Schema**: Create a schema that ensures data integrity and supports complex queries efficiently.
