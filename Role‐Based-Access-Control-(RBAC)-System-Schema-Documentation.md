@@ -77,3 +77,6 @@ Represents entities that can own data and have users and roles under them.
 | domain        | text                        | The domain associated with the tenant.   |
 | createdAt     | timestamp with time zone    | Timestamp when the tenant was created.   |
 | updatedAt     | timestamp with time zone    | Timestamp when the tenant was last updated. |
+
+
+![RBAC ER](https://github.com/tekdi/shiksha-backend/assets/8510258/8c81065e-113c-43c3-9027-f20d56939554)
