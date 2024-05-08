@@ -24,7 +24,7 @@ The `Privileges` table stores information about specific privileges or permissio
 
 ### Roles Table
 
-The `Roles` table defines roles which are collections of privileges.
+These roles will be designated for the user.
 
 | Column        | Type                        | Description                              |
 |---------------|-----------------------------|------------------------------------------|
