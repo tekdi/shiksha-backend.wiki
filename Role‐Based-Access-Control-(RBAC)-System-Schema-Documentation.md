@@ -3,7 +3,7 @@ This documentation outlines the schema for a Role-Based Access Control (RBAC) sy
 ## Tables Overview
 
 - **Privileges**: Defines individual access rights or permissions.
-- **Roles**: Groups of privileges assigned to different user types.
+- **Roles**: These are roles will be for user.
 - **RolePrivilegesMapping**: Maps roles to their respective privileges.
 - **UserRolesMapping**: Associates users with specific roles.
 - **Tenants**: Represents distinct entities or domains that segregate data across different users and roles.
