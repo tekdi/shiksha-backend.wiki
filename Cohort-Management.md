@@ -18,7 +18,7 @@ We will design and implement a database schema to store information about cohort
 | cohortId              | UUID              | Primary key                                              |
 | name                  | VARCHAR           | Name of the cohort                                       |
 | type                  | VARCHAR           | Type of the cohort                                       |
-| parentId              | VARCHAR           | ID of the parent cohort (if any)                         |
+| parentId              | UUID              | ID of the parent cohort (if any)                         |
 | image                 | VARCHAR           | Path to an image associated with the cohort              |
 | tenantId              | UUID              | Foreign key referencing the Tenants table                |
 | createdBy             | UUID              | ID of the user who created the cohort                    |
